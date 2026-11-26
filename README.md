@@ -33,6 +33,20 @@ dotnet run --project src/TemplateProject.Api
 
 In the Development environment, pending EF Core migrations are applied automatically on startup, and Swagger UI is available at `/swagger`.
 
+## Running with Docker
+
+```bash
+docker compose up --build
+```
+
+This builds the Api image from the root `Dockerfile` (multi-stage: SDK build/publish, ASP.NET runtime final image) and starts it alongside a PostgreSQL container, wired together via `docker-compose.yml`. The API is then available at `http://localhost:8080` (Swagger at `http://localhost:8080/swagger`).
+
+To build just the image:
+
+```bash
+docker build -t templateproject-api .
+```
+
 ## Migrations
 
 ```bash
