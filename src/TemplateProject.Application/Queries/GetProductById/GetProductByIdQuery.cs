@@ -1,8 +1,9 @@
 using TemplateProject.Application.Common;
 using TemplateProject.Application.Common.Errors;
+using TemplateProject.Application.Repositories;
 using TemplateProject.Contracts.Products;
 
-namespace TemplateProject.Application.Products.GetProductById;
+namespace TemplateProject.Application.Queries.GetProductById;
 
 public sealed class GetProductByIdQuery : IGetProductByIdQuery
 {

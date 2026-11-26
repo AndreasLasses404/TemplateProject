@@ -1,6 +1,6 @@
 using TemplateProject.Application.Common;
 
-namespace TemplateProject.Application.Products.DeleteProduct;
+namespace TemplateProject.Application.Services.DeleteProduct;
 
 public interface IDeleteProductService : IService<Guid, Unit>
 {

@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using TemplateProject.Application.Products;
+using TemplateProject.Application.Repositories;
 using TemplateProject.Domain.Products;
 
 namespace TemplateProject.Infrastructure.Persistence.Repositories;

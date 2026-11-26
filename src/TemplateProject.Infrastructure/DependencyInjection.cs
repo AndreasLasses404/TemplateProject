@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using TemplateProject.Application.Products;
+using TemplateProject.Application.Repositories;
 using TemplateProject.Infrastructure.Persistence;
 using TemplateProject.Infrastructure.Persistence.Repositories;
 

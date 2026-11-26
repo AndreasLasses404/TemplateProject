@@ -1,5 +1,5 @@
 using TemplateProject.Contracts.Products;
 
-namespace TemplateProject.Application.Products.UpdateProduct;
+namespace TemplateProject.Application.Services.UpdateProduct;
 
 public sealed record UpdateProductCommand(Guid Id, UpdateProductRequest Body);

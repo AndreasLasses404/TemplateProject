@@ -1,7 +1,8 @@
 using TemplateProject.Application.Common;
 using TemplateProject.Application.Common.Errors;
+using TemplateProject.Application.Repositories;
 
-namespace TemplateProject.Application.Products.DeleteProduct;
+namespace TemplateProject.Application.Services.DeleteProduct;
 
 public sealed class DeleteProductService : IDeleteProductService
 {

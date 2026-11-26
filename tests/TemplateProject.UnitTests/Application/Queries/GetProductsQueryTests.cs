@@ -1,10 +1,10 @@
 using Moq;
 using TemplateProject.Application.Common;
-using TemplateProject.Application.Products;
-using TemplateProject.Application.Products.GetProducts;
+using TemplateProject.Application.Repositories;
+using TemplateProject.Application.Queries.GetProducts;
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.UnitTests.Application.Products;
+namespace TemplateProject.UnitTests.Application.Queries;
 
 public class GetProductsQueryTests
 {

@@ -1,9 +1,9 @@
 using Moq;
-using TemplateProject.Application.Products;
-using TemplateProject.Application.Products.DeleteProduct;
+using TemplateProject.Application.Repositories;
+using TemplateProject.Application.Services.DeleteProduct;
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.UnitTests.Application.Products;
+namespace TemplateProject.UnitTests.Application.Services;
 
 public class DeleteProductServiceTests
 {

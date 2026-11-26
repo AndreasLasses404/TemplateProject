@@ -1,10 +1,10 @@
 using TemplateProject.Api.Extensions;
 using TemplateProject.Application.Common;
-using TemplateProject.Application.Products.CreateProduct;
-using TemplateProject.Application.Products.DeleteProduct;
-using TemplateProject.Application.Products.GetProductById;
-using TemplateProject.Application.Products.GetProducts;
-using TemplateProject.Application.Products.UpdateProduct;
+using TemplateProject.Application.Queries.GetProductById;
+using TemplateProject.Application.Queries.GetProducts;
+using TemplateProject.Application.Services.CreateProduct;
+using TemplateProject.Application.Services.DeleteProduct;
+using TemplateProject.Application.Services.UpdateProduct;
 using TemplateProject.Contracts.Common;
 using TemplateProject.Contracts.Products;
 

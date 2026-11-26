@@ -1,9 +1,9 @@
 using Moq;
-using TemplateProject.Application.Products;
-using TemplateProject.Application.Products.GetProductById;
+using TemplateProject.Application.Repositories;
+using TemplateProject.Application.Queries.GetProductById;
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.UnitTests.Application.Products;
+namespace TemplateProject.UnitTests.Application.Queries;
 
 public class GetProductByIdQueryTests
 {

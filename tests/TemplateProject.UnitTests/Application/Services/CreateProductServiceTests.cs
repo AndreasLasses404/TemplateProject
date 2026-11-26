@@ -1,10 +1,10 @@
 using Moq;
-using TemplateProject.Application.Products;
-using TemplateProject.Application.Products.CreateProduct;
+using TemplateProject.Application.Repositories;
+using TemplateProject.Application.Services.CreateProduct;
 using TemplateProject.Contracts.Products;
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.UnitTests.Application.Products;
+namespace TemplateProject.UnitTests.Application.Services;
 
 public class CreateProductServiceTests
 {

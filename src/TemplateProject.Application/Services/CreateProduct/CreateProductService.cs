@@ -1,9 +1,10 @@
 using TemplateProject.Application.Common;
 using TemplateProject.Application.Common.Errors;
+using TemplateProject.Application.Repositories;
 using TemplateProject.Contracts.Products;
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.Application.Products.CreateProduct;
+namespace TemplateProject.Application.Services.CreateProduct;
 
 public sealed class CreateProductService : ICreateProductService
 {

@@ -6,7 +6,7 @@ A .NET 10 minimal API template following REST conventions, SOLID, and Clean Arch
 
 - **TemplateProject.Domain** — entities and business invariants. No dependencies.
 - **TemplateProject.Contracts** — request/response DTOs (DataAnnotations-validated). No dependencies.
-- **TemplateProject.Application** — all business logic, as one query (reads) or service (writes) class per endpoint. Depends on Domain + Contracts; defines repository interfaces implemented by Infrastructure (Dependency Inversion).
+- **TemplateProject.Application** — all business logic, as one query (reads) or service (writes) class per endpoint, organized into top-level `Queries/`, `Services/`, and `Repositories/` folders (one subfolder per feature under `Queries`/`Services`). Depends on Domain + Contracts; `Repositories/` holds the interfaces Infrastructure implements (Dependency Inversion).
 - **TemplateProject.Infrastructure** — EF Core + PostgreSQL repository implementations, DbContext, migrations.
 - **TemplateProject.Api** — minimal API endpoints (one class per endpoint, auto-registered via `IEndpoint`), Swagger, validation, DI wiring, `Program.cs`.
 - **TemplateProject.UnitTests** — xUnit + Moq tests for Domain and Application logic.

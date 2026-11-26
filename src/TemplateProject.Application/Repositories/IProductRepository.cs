@@ -1,6 +1,6 @@
 using TemplateProject.Domain.Products;
 
-namespace TemplateProject.Application.Products;
+namespace TemplateProject.Application.Repositories;
 
 /// <summary>
 /// All database access for <see cref="Product"/> is confined behind this interface.
