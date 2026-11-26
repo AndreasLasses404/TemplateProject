@@ -18,7 +18,7 @@ public class GetProductByIdQueryTests
     [Fact]
     public async Task ExecuteAsync_WhenProductExists_ReturnsMappedResponse()
     {
-        var product = Product.Create("Widget", "description", 9.99m, DateTimeOffset.UtcNow);
+        var product = Product.Create("Widget", "description", 9.99m);
         _productRepository
             .Setup(r => r.GetByIdAsync(product.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(product);

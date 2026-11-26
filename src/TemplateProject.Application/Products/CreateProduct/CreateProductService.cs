@@ -8,12 +8,10 @@ namespace TemplateProject.Application.Products.CreateProduct;
 public sealed class CreateProductService : ICreateProductService
 {
     private readonly IProductRepository _productRepository;
-    private readonly TimeProvider _timeProvider;
 
-    public CreateProductService(IProductRepository productRepository, TimeProvider timeProvider)
+    public CreateProductService(IProductRepository productRepository)
     {
         _productRepository = productRepository;
-        _timeProvider = timeProvider;
     }
 
     public async Task<Result<ProductResponse>> ExecuteAsync(CreateProductRequest request, CancellationToken cancellationToken)
@@ -25,7 +23,7 @@ public sealed class CreateProductService : ICreateProductService
                 Error.Conflict("Product.NameAlreadyExists", $"A product named '{request.Name}' already exists."));
         }
 
-        var product = Product.Create(request.Name, request.Description, request.Price, _timeProvider.GetUtcNow());
+        var product = Product.Create(request.Name, request.Description, request.Price);
 
         _productRepository.Add(product);
         await _productRepository.SaveChangesAsync(cancellationToken);

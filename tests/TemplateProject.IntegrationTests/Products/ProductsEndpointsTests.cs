@@ -26,6 +26,8 @@ public class ProductsEndpointsTests : IClassFixture<IntegrationTestWebAppFactory
         var body = await response.Content.ReadFromJsonAsync<ProductResponse>();
         Assert.NotNull(body);
         Assert.Equal(request.Name, body!.Name);
+        Assert.NotEqual(default, body.CreatedAtUtc);
+        Assert.Null(body.UpdatedAtUtc);
     }
 
     [Fact]
@@ -82,6 +84,8 @@ public class ProductsEndpointsTests : IClassFixture<IntegrationTestWebAppFactory
         var body = await response.Content.ReadFromJsonAsync<ProductResponse>();
         Assert.Equal(update.Name, body!.Name);
         Assert.Equal(19.99m, body.Price);
+        Assert.NotNull(body.UpdatedAtUtc);
+        Assert.True(body.UpdatedAtUtc >= body.CreatedAtUtc);
     }
 
     [Fact]

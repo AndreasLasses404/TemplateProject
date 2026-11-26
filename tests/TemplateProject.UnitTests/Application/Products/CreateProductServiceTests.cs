@@ -13,7 +13,7 @@ public class CreateProductServiceTests
 
     public CreateProductServiceTests()
     {
-        _service = new CreateProductService(_productRepository.Object, TimeProvider.System);
+        _service = new CreateProductService(_productRepository.Object);
     }
 
     [Fact]

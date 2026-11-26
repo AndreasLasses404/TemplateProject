@@ -13,7 +13,7 @@ public class UpdateProductServiceTests
 
     public UpdateProductServiceTests()
     {
-        _service = new UpdateProductService(_productRepository.Object, TimeProvider.System);
+        _service = new UpdateProductService(_productRepository.Object);
     }
 
     [Fact]
@@ -35,7 +35,7 @@ public class UpdateProductServiceTests
     [Fact]
     public async Task ExecuteAsync_WhenNameTakenByAnotherProduct_ReturnsConflict()
     {
-        var product = Product.Create("Widget", "description", 1m, DateTimeOffset.UtcNow);
+        var product = Product.Create("Widget", "description", 1m);
         _productRepository
             .Setup(r => r.GetByIdAsync(product.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(product);
@@ -54,7 +54,7 @@ public class UpdateProductServiceTests
     [Fact]
     public async Task ExecuteAsync_WithValidData_UpdatesProductAndReturnsResponse()
     {
-        var product = Product.Create("Widget", "description", 1m, DateTimeOffset.UtcNow);
+        var product = Product.Create("Widget", "description", 1m);
         _productRepository
             .Setup(r => r.GetByIdAsync(product.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(product);

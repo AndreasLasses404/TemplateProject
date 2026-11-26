@@ -21,8 +21,8 @@ public class GetProductsQueryTests
     {
         var products = new List<Product>
         {
-            Product.Create("Widget", "d1", 1m, DateTimeOffset.UtcNow),
-            Product.Create("Gadget", "d2", 2m, DateTimeOffset.UtcNow),
+            Product.Create("Widget", "d1", 1m),
+            Product.Create("Gadget", "d2", 2m),
         };
         _productRepository
             .Setup(r => r.GetPagedAsync(0, 20, It.IsAny<CancellationToken>()))

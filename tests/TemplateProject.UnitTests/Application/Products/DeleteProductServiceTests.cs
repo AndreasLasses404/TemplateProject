@@ -18,7 +18,7 @@ public class DeleteProductServiceTests
     [Fact]
     public async Task ExecuteAsync_WhenProductExists_RemovesItAndSucceeds()
     {
-        var product = Product.Create("Widget", "description", 1m, DateTimeOffset.UtcNow);
+        var product = Product.Create("Widget", "description", 1m);
         _productRepository
             .Setup(r => r.GetByIdAsync(product.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(product);

@@ -7,12 +7,10 @@ namespace TemplateProject.Application.Products.UpdateProduct;
 public sealed class UpdateProductService : IUpdateProductService
 {
     private readonly IProductRepository _productRepository;
-    private readonly TimeProvider _timeProvider;
 
-    public UpdateProductService(IProductRepository productRepository, TimeProvider timeProvider)
+    public UpdateProductService(IProductRepository productRepository)
     {
         _productRepository = productRepository;
-        _timeProvider = timeProvider;
     }
 
     public async Task<Result<ProductResponse>> ExecuteAsync(UpdateProductCommand request, CancellationToken cancellationToken)
@@ -31,7 +29,7 @@ public sealed class UpdateProductService : IUpdateProductService
                 Error.Conflict("Product.NameAlreadyExists", $"A product named '{request.Body.Name}' already exists."));
         }
 
-        product.UpdateDetails(request.Body.Name, request.Body.Description, request.Body.Price, _timeProvider.GetUtcNow());
+        product.UpdateDetails(request.Body.Name, request.Body.Description, request.Body.Price);
         await _productRepository.SaveChangesAsync(cancellationToken);
 
         return new ProductResponse(

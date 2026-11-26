@@ -14,8 +14,8 @@ public sealed class Product : AuditableEntity
 
     public decimal Price { get; private set; }
 
-    private Product(Guid id, string name, string description, decimal price, DateTimeOffset createdAtUtc)
-        : base(id, createdAtUtc)
+    private Product(Guid id, string name, string description, decimal price)
+        : base(id)
     {
         Name = name;
         Description = description;
@@ -30,16 +30,16 @@ public sealed class Product : AuditableEntity
         Description = string.Empty;
     }
 
-    public static Product Create(string name, string description, decimal price, DateTimeOffset utcNow)
+    public static Product Create(string name, string description, decimal price)
     {
         ValidateName(name);
         ValidateDescription(description);
         ValidatePrice(price);
 
-        return new Product(Guid.NewGuid(), name.Trim(), description.Trim(), price, utcNow);
+        return new Product(Guid.NewGuid(), name.Trim(), description.Trim(), price);
     }
 
-    public void UpdateDetails(string name, string description, decimal price, DateTimeOffset utcNow)
+    public void UpdateDetails(string name, string description, decimal price)
     {
         ValidateName(name);
         ValidateDescription(description);
@@ -48,7 +48,6 @@ public sealed class Product : AuditableEntity
         Name = name.Trim();
         Description = description.Trim();
         Price = price;
-        MarkUpdated(utcNow);
     }
 
     private static void ValidateName(string name)
