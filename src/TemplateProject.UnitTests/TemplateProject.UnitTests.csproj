@@ -20,9 +20,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\TemplateProject.Application\TemplateProject.Application.csproj" />
-    <ProjectReference Include="..\..\src\TemplateProject.Domain\TemplateProject.Domain.csproj" />
-    <ProjectReference Include="..\..\src\TemplateProject.Contracts\TemplateProject.Contracts.csproj" />
+    <ProjectReference Include="..\TemplateProject.Application\TemplateProject.Application.csproj" />
+    <ProjectReference Include="..\TemplateProject.Domain\TemplateProject.Domain.csproj" />
+    <ProjectReference Include="..\TemplateProject.Contracts\TemplateProject.Contracts.csproj" />
   </ItemGroup>
 
 </Project>
