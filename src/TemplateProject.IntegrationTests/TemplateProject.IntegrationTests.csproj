@@ -21,10 +21,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\TemplateProject.Api\TemplateProject.Api.csproj" />
-    <ProjectReference Include="..\..\src\TemplateProject.Application\TemplateProject.Application.csproj" />
-    <ProjectReference Include="..\..\src\TemplateProject.Infrastructure\TemplateProject.Infrastructure.csproj" />
-    <ProjectReference Include="..\..\src\TemplateProject.Contracts\TemplateProject.Contracts.csproj" />
+    <ProjectReference Include="..\TemplateProject.Api\TemplateProject.Api.csproj" />
+    <ProjectReference Include="..\TemplateProject.Application\TemplateProject.Application.csproj" />
+    <ProjectReference Include="..\TemplateProject.Infrastructure\TemplateProject.Infrastructure.csproj" />
+    <ProjectReference Include="..\TemplateProject.Contracts\TemplateProject.Contracts.csproj" />
   </ItemGroup>
 
 </Project>

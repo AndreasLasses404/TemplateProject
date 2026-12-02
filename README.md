@@ -57,6 +57,6 @@ dotnet ef migrations add <Name> --project src/TemplateProject.Infrastructure --s
 ## Tests
 
 ```bash
-dotnet test tests/TemplateProject.UnitTests
-dotnet test tests/TemplateProject.IntegrationTests   # requires Docker (Testcontainers spins up real PostgreSQL)
+dotnet test src/TemplateProject.UnitTests
+dotnet test src/TemplateProject.IntegrationTests   # requires Docker (Testcontainers spins up real PostgreSQL)
 ```
